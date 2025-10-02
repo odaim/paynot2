@@ -1,0 +1,36 @@
+تعليمات إضافة روابط خطط الاشتراك في الصفحات:
+
+1. في الصفحة الرئيسية (index.html):
+   أضف هذا الزر في منطقة الأزرار الرئيسية:
+   ```html
+   <button onclick="window.location.href='subscriptions.html'">خطط الاشتراك</button>
+   ```
+
+2. في صفحة الإعدادات (settings.html):
+   أضف رابط في قائمة التنقل العلوية:
+   ```html
+   <a href="subscriptions.html" class="nav-btn">
+       <i class="fas fa-crown"></i> الاشتراكات
+   </a>
+   ```
+
+3. في صفحة إضافة الديون (add-debt.html):
+   أضف رابط في قائمة التنقل العلوية:
+   ```html
+   <a href="subscriptions.html" class="nav-btn">
+       <i class="fas fa-crown"></i> الاشتراكات
+   </a>
+   ```
+
+4. في صفحة التقارير (reports.html):
+   أضف رابط في قائمة التنقل العلوية:
+   ```html
+   <a href="subscriptions.html" class="nav-btn">
+       <i class="fas fa-crown"></i> الاشتراكات
+   </a>
+   ```
+
+5. في صفحة الاشتراكات (subscriptions.html):
+   تأكد من وجود قائمة تنقل تحتوي على جميع الصفحات.
+
+هذا سيجعل التنقل بين الصفحات أسهل ويضمن وصول المستخدمين إلى خطط الاشتراك بسهولة.
